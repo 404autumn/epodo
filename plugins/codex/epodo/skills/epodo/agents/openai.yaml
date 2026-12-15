@@ -1,0 +1,6 @@
+interface:
+  display_name: "epodo"
+  short_description: "AI development guidance"
+policy:
+  products: [CODEX]
+  allow_implicit_invocation: false

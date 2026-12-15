@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.0-beta.2",
+  "entries": [
+    {
+      "path": "OPERATING_MODEL.md",
+      "role": "common",
+      "byteLength": 30924,
+      "sha256": "239904a47da8041035602987b49698c11faff4a4c72e0ce4afec09611f002b2a"
+    },
+    {
+      "path": "templates/blueprint.md",
+      "role": "starter",
+      "byteLength": 4312,
+      "sha256": "3738fc788c3035cb14e4fda7cf9117fd30c0d72de262c5eb022abe3a2057cd6a"
+    },
+    {
+      "path": "workflows/authoritative-update.md",
+      "role": "specialist",
+      "byteLength": 8013,
+      "sha256": "f9f733b549496b33d4c88b53ce2b572b9687e811c578721040176aec472f306d"
+    },
+    {
+      "path": "workflows/continuity.md",
+      "role": "specialist",
+      "byteLength": 20615,
+      "sha256": "34a7d489b4114273532e922fd12aa244a807376cfa03ea2827ad91c9840b38fa"
+    },
+    {
+      "path": "workflows/design.md",
+      "role": "specialist",
+      "byteLength": 20139,
+      "sha256": "1eb3ae06fc14ba8883d499a76ec04d60f4a813181dd43a28e679cda0ffc54a63"
+    },
+    {
+      "path": "workflows/development.md",
+      "role": "specialist",
+      "byteLength": 14106,
+      "sha256": "a23dfc442acda1200b97d78df3f00f7ec377e3d22b9350f891264546305411a2"
+    },
+    {
+      "path": "workflows/environment-and-instructions.md",
+      "role": "specialist",
+      "byteLength": 10197,
+      "sha256": "8f1f920b4b9c5bec2c4fc633ecc109423fddc1736111cb63cae13012b1910161"
+    },
+    {
+      "path": "workflows/inspection-audit.md",
+      "role": "specialist",
+      "byteLength": 9210,
+      "sha256": "b9ce67991a47dfba508d1091c1435b735510434606102ce0701063073e3d51cb"
+    },
+    {
+      "path": "workflows/inspection-document.md",
+      "role": "specialist",
+      "byteLength": 5584,
+      "sha256": "f4ce7143b07a6c6483c29002d753043516cc774b49cb4d4b219bb4463e45f3d7"
+    },
+    {
+      "path": "workflows/inspection-pretest.md",
+      "role": "specialist",
+      "byteLength": 10879,
+      "sha256": "2874324ead0185aa1e4db824830c8ca3143cebf23d15bf6a1d4d079ada080a1c"
+    },
+    {
+      "path": "workflows/inspection.md",
+      "role": "shared",
+      "byteLength": 4299,
+      "sha256": "d77c39c081e188f267aead082cf604fd0348cbabf8e132b91cb23596f999f6ae"
+    },
+    {
+      "path": "workflows/research.md",
+      "role": "specialist",
+      "byteLength": 12322,
+      "sha256": "2bf10d0fabcf0cc198049fd840489ea4ab9135717678fb208cb3bbf013c4db1b"
+    },
+    {
+      "path": "workflows/teardown.md",
+      "role": "specialist",
+      "byteLength": 20037,
+      "sha256": "a0da453c07cd635fe82a5778accf6e38139f9ec69b096a061c77d412934b16b8"
+    },
+    {
+      "path": "workflows/user-testing.md",
+      "role": "specialist",
+      "byteLength": 3520,
+      "sha256": "73a4a4bc8ed3b6ab06311249f6c574cb7b2388bb7dd61c0e27be952f8d94af4c"
+    }
+  ],
+  "releaseId": "0.1.0-beta.2+source.cbd0bc1e23a687c29ec5873bcd4bfbc34e4546539ed2bb152e032b09ecf90f35"
+}

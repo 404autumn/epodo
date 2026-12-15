@@ -1,0 +1,16 @@
+{
+  "name": "epodo",
+  "description": "Optional AI development guidance. Skills only; no hooks, MCP servers or executables.",
+  "owner": {
+    "name": "404autumn",
+    "url": "https://github.com/404autumn"
+  },
+  "plugins": [
+    {
+      "name": "epodo",
+      "description": "Optional AI development guidance. Skills only; no hooks, MCP servers or executables.",
+      "category": "productivity",
+      "source": "./plugins/claude-code/epodo"
+    }
+  ]
+}

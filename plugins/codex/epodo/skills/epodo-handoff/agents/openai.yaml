@@ -1,0 +1,6 @@
+interface:
+  display_name: "epodo Handoff"
+  short_description: "Session and environment transfer"
+policy:
+  products: [CODEX]
+  allow_implicit_invocation: false

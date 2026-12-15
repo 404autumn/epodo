@@ -1,0 +1,12 @@
+{
+  "name": "epodo",
+  "version": "0.1.0-beta.2",
+  "description": "Optional AI development guidance for planning, design, implementation, inspection, redesign and project continuity. Use only when explicitly selected.",
+  "author": {
+    "name": "epodo"
+  },
+  "homepage": "https://404autumn.github.io/epodo/",
+  "repository": "https://github.com/404autumn/epodo",
+  "license": "MIT",
+  "icon": "./assets/icon.png"
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "epodo Test"
+  short_description: "Guided progress and final user testing"
+policy:
+  products: [CODEX]
+  allow_implicit_invocation: false

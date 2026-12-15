@@ -1,0 +1,20 @@
+{
+  "name": "epodo",
+  "interface": {
+    "displayName": "epodo"
+  },
+  "plugins": [
+    {
+      "name": "epodo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/epodo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
