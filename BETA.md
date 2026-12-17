@@ -107,3 +107,9 @@ epodo를 고르고 평소처럼 요청하세요. 질문, 문서 작성, 새 기�
 | 로그인한 AI의 수행, 기획·개발·검사·테스트·이관 | 실제 사용자 여정 검증 대상. 자동 빌드 결과만으로 보장하지 않습니다. |
 
 새 경로를 처음 시험할 때는 중요한 데이터와 분리한 환경을 권장합니다. [Issues](https://github.com/404autumn/epodo/issues)에 사용한 버전, AI 환경, 운영체제, 요청과 실제 결과를 알려 주세요. 인증정보·개인정보·비공개 원문은 공개 제보에 포함하지 마세요.
+
+## 6. 문의하기
+
+일반 문의와 제안, 협업은 [404autumn.dev@gmail.com](mailto:404autumn.dev@gmail.com)이나 [홈페이지의 문의 안내](https://404autumn.github.io/epodo/#ko/docs/beta/contact)를 이용하세요. 공개해도 되는 오류 제보와 개선 의견은 [Issues](https://github.com/404autumn/epodo/issues)에, 보안 문제는 [비공개 보안 제보](https://github.com/404autumn/epodo/blob/main/SECURITY.md)로 보내 주세요. 비밀번호나 토큰, 개인정보, 비공개 프로젝트 자료는 보내지 마세요. 이메일 주소와 내용은 문의에 답하는 데만 씁니다.
+
+epodo 자체는 이용 정보를 수집하지 않습니다. 홈페이지는 고른 AI를 브라우저(localStorage)에 저장하고, 글꼴을 Google Fonts에서 불러옵니다.

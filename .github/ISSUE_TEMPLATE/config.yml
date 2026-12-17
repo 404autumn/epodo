@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security issue (private) / 보안 문제 (비공개)
+    url: https://github.com/404autumn/epodo/blob/main/SECURITY.md
+    about: Report privately here instead of in public Issues. 공개 Issues 대신 이곳으로 비공개 제보해 주세요.
+  - name: Questions and suggestions / 문의·제안
+    url: https://404autumn.github.io/epodo/#en/docs/beta/contact
+    about: Contact by email / 이메일로 문의하기

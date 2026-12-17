@@ -107,3 +107,9 @@ Update or remove chat plugins through the app's Plugins management interface. Fo
 | Signed-in AI, planning, building, inspection, testing and handoff | Actual user journeys require verification. A successful build is not proof of these outcomes. |
 
 For early trials, use a separate environment without important data. Report issues with release, client/version, OS, request and observed result in [Issues](https://github.com/404autumn/epodo/issues). Never include secrets, personal information or private project originals.
+
+## 6. Contact
+
+For general questions, suggestions or collaboration, email [404autumn.dev@gmail.com](mailto:404autumn.dev@gmail.com) or see the [contact section on the website](https://404autumn.github.io/epodo/#en/docs/beta/contact). Post public bug reports and suggestions in [Issues](https://github.com/404autumn/epodo/issues), and [report security problems privately](https://github.com/404autumn/epodo/blob/main/SECURITY.md). Please don't send passwords, tokens, personal information or private project files. Your email address and message are used only to respond to you.
+
+epodo itself does not collect usage data. The website saves the AI you select in your browser (localStorage) and loads fonts from Google Fonts.

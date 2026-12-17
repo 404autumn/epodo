@@ -42,7 +42,7 @@ epodo를 고르고 평소처럼 요청하면 됩니다. 따로 배울 명령어�
 
 ## 배포 및 베타
 
-[공식 릴리스 v0.1.0-beta.3](https://github.com/404autumn/epodo/releases/tag/v0.1.0-beta.3) · [검증 범위](BETA.md#5-검증-범위) · [문제 제보](https://github.com/404autumn/epodo/issues)
+[공식 릴리스 v0.1.0-beta.3](https://github.com/404autumn/epodo/releases/tag/v0.1.0-beta.3) · [검증 범위](BETA.md#5-검증-범위) · [문제 제보](https://github.com/404autumn/epodo/issues) · [문의하기 / Contact](https://404autumn.github.io/epodo/#ko/docs/beta/contact) · [보안 제보 / Security](SECURITY.md)
 
 epodo 자체는 [MIT 라이선스](LICENSE)로 무료이며 상시 서버, 별도 API 키 또는 사용자 계정을 운영하지 않습니다. 쓰는 AI의 요금제와 실제 제품 운영 비용은 별개입니다. 베타는 모든 환경에서의 정식 지원을 뜻하지 않습니다. 실제 설치 및 AI 수행의 확인 범위는 릴리스 기록과 베타 안내를 확인하세요.
 

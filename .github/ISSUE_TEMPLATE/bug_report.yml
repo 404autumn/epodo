@@ -1,0 +1,24 @@
+name: Bug report / 문제 제보
+description: Installation problems or unexpected behavior / 설치 문제나 예상과 다른 동작
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Don't include passwords, tokens, personal information or private files. 비밀번호·토큰·개인정보·비공개 자료는 넣지 마세요.
+  - type: input
+    id: version
+    attributes: { label: epodo version / epodo 버전, placeholder: 0.1.0-beta.3 }
+    validations: { required: true }
+  - type: dropdown
+    id: client
+    attributes:
+      label: AI you use / 쓰는 AI
+      options: [ChatGPT, Claude, Codex, Claude Code, Other / 기타]
+    validations: { required: true }
+  - type: input
+    id: os
+    attributes: { label: Operating system and device / 운영체제·기기, placeholder: "Windows 11 / macOS / Linux / iPhone ..." }
+  - type: textarea
+    id: what
+    attributes: { label: Your request and what actually happened / 보낸 요청과 실제로 일어난 일 }
+    validations: { required: true }
