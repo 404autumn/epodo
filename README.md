@@ -27,7 +27,7 @@ https://github.com/404autumn/epodo/blob/main/INSTALL-FOR-AI.md 를 읽고, 내 �
 | Codex | `codex plugin marketplace add 404autumn/epodo` 후 지원하는 CLI에서 `codex plugin add epodo@epodo` 또는 플러그인 목록에서 설치 | `$epodo` |
 | Claude Code | `/plugin install epodo --marketplace https://github.com/404autumn/epodo.git` | `/epodo:epodo` |
 
-설치 메뉴는 계정, 요금제, 조직 설정에 따라 다를 수 있습니다. 플러그인을 쓸 수 없는 환경이라면 [베타 안내](BETA.md#4-관리-및-대체-배포-자료)의 대체 자료를 쓰세요.
+ChatGPT와 Claude 플러그인은 PC 웹브라우저에서 설치하세요. 설치 메뉴는 계정, 요금제, 조직 설정에 따라 다를 수 있습니다. 플러그인을 쓸 수 없는 환경이라면 [베타 안내](BETA.md#4-관리-및-대체-배포-자료)의 대체 자료를 쓰세요.
 
 ## 무엇을 도와주나요?
 
@@ -50,4 +50,4 @@ epodo 자체는 [MIT 라이선스](LICENSE)로 무료이며 상시 서버, 별�
 
 AI grows freely. epodo keeps it on course.
 
-epodo brings development expertise to work you do with AI and helps it keep your goals and decisions as the reference point. Install the epodo plugin in ChatGPT, Claude, Codex or Claude Code by following the [installation guide](https://404autumn.github.io/epodo/#en/docs/install) (or ask a coding agent to follow [INSTALL-FOR-AI.md](INSTALL-FOR-AI.md)), then select epodo and ask as usual. Where plugins are unavailable, see the [alternative files](BETA-en.md). The result is intended to remain yours and maintainable without epodo. [English guide](BETA-en.md) · [Website](https://404autumn.github.io/epodo/#en/home).
+epodo brings development expertise to work you do with AI and helps it keep your goals and decisions as the reference point. Install the epodo plugin in ChatGPT, Claude, Codex or Claude Code by following the [installation guide](https://404autumn.github.io/epodo/#en/docs/install) (or ask a coding agent to follow [INSTALL-FOR-AI.md](INSTALL-FOR-AI.md)), then select epodo and ask as usual. Install the ChatGPT and Claude plugins in a desktop web browser. Where plugins are unavailable, see the [alternative files](BETA-en.md). The result is intended to remain yours and maintainable without epodo. [English guide](BETA-en.md) · [Website](https://404autumn.github.io/epodo/#en/home).

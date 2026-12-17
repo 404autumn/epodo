@@ -6,7 +6,7 @@ epodo는 MIT 라이선스로 무료 배포합니다. 아래는 beta.3 배포용 
 
 ## 1. 설치하기
 
-평소 쓰는 AI에 epodo 플러그인을 설치하세요. 설치 메뉴와 방법은 계정, 요금제, 조직 설정에 따라 다를 수 있습니다. 먼저 기존 등록과 계정 동기화 여부를 확인해 중복 설치를 피하세요.
+평소 쓰는 AI에 epodo 플러그인을 설치하세요. ChatGPT와 Claude 플러그인은 PC 웹브라우저에서 설치하세요. 설치 메뉴와 방법은 계정, 요금제, 조직 설정에 따라 다를 수 있습니다. 먼저 기존 등록과 계정 동기화 여부를 확인해 중복 설치를 피하세요.
 
 ### AI에게 설치 요청하기
 
@@ -27,7 +27,7 @@ https://github.com/404autumn/epodo/blob/main/INSTALL-FOR-AI.md 를 읽고, 내 �
 | Codex | `codex plugin marketplace add 404autumn/epodo`로 마켓플레이스를 추가한 뒤, 지원하는 CLI에서는 `codex plugin add epodo@epodo`로 설치합니다. 명령을 쓸 수 없다면 플러그인 목록에서 고릅니다. |
 | Claude Code | `/plugin install epodo --marketplace https://github.com/404autumn/epodo.git` 명령으로 설치합니다. |
 
-[홈페이지 설치 안내](https://404autumn.github.io/epodo/#ko/docs/install)에서 ChatGPT와 Claude의 화면별 설치 예시와 환경별 자세한 방법을 볼 수 있습니다. GIF는 beta.2 화면으로 만든 참고 자료이며, beta.3 설치를 끝까지 확인한 영상은 아닙니다.
+[홈페이지 설치 안내](https://404autumn.github.io/epodo/#ko/docs/install)에서 ChatGPT와 Claude의 화면별 설치 예시와 환경별 자세한 방법을 볼 수 있습니다. GIF는 beta.2 화면을 바탕으로 다시 그린 참고 자료이며, beta.3 설치를 확인한 영상은 아닙니다.
 
 ### 다른 설치 방법과 확인 사항
 

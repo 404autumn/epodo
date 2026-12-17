@@ -6,7 +6,7 @@ epodo is free under the MIT License. This guide describes the beta.3 distributio
 
 ## 1. Install
 
-Install the epodo plugin in the AI you already use. Available menus and methods vary by account, plan and organization settings. Check existing and account-synced registrations to avoid duplicates.
+Install the epodo plugin in the AI you already use. Install the ChatGPT and Claude plugins in a desktop web browser. Available menus and methods vary by account, plan and organization settings. Check existing and account-synced registrations to avoid duplicates.
 
 ### Ask your AI to install
 
@@ -27,7 +27,7 @@ The [AI installation guide](INSTALL-FOR-AI.md) helps the agent choose an appropr
 | Codex | Run `codex plugin marketplace add 404autumn/epodo`, then `codex plugin add epodo@epodo` in a supported CLI, or select epodo from the Plugins directory. |
 | Claude Code | Run `/plugin install epodo --marketplace https://github.com/404autumn/epodo.git`. |
 
-See the [website installation guide](https://404autumn.github.io/epodo/#en/docs/install) for the ChatGPT and Claude screen-by-screen examples and detailed installation routes. The GIFs are edited beta.2 web screens, not recordings of completed beta.3 installations.
+See the [website installation guide](https://404autumn.github.io/epodo/#en/docs/install) for the ChatGPT and Claude screen-by-screen examples and detailed installation routes. The GIFs illustrate installation based on beta.2 screens, not recordings of completed beta.3 installations.
 
 ### Other installation routes and checks
 
