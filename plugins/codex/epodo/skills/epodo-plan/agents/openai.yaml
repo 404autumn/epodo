@@ -1,0 +1,6 @@
+interface:
+  display_name: "epodo Plan"
+  short_description: "Product planning and technical design"
+policy:
+  products: [CHAT, CODEX]
+  allow_implicit_invocation: false

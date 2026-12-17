@@ -56,7 +56,7 @@ When real evidence conflicts with a contract, find the cause — implementation 
 
 For consequential decisions, contracts and acceptance, read the complete authoritative artifacts and project-required originals (including any project evidence router). Close accessible evidence before declaring a gap, starting research or asking the user. Report inaccessible, stale or uncertain evidence as an exact open item; never fill it with guessed design or preference. A summary that drops material conditions cannot replace its original.
 
-Reuse complete readings and verified findings while their identity and scope are unchanged; recheck after context loss, change, conflict, drift or failure. Menu/navigation requests, ordinary non-epodo work and simple questions load no operation files. Reading another operation's criteria does not invoke that operation.
+Reuse complete readings and verified findings while their identity and scope are unchanged; recheck after context loss, change, conflict, drift or failure. A read-tool failure is not proof that an original is missing. Recover the exact matching original through permitted means available in the client, including complete earlier readings or partial reads that together cover it. Respect actual access denial; if the necessary identity or complete meaning remains unavailable, name the gap and pause only dependent work. Menu/navigation requests, ordinary non-epodo work and simple questions load no operation files. Reading another operation's criteria does not invoke that operation.
 
 Use the guidance version that matches the current invocation; copies and adapters never become competing owners. Reconcile material changes at an actual transition, without restarting valid work. Do not mix incompatible versions or infer freshness from a version string, link or hash. Do not interrupt ongoing work just to upgrade.
 
@@ -178,6 +178,16 @@ For environment-specific commands, establish OS/shell, executable, options, work
 Within the agreed constraints, write simple, readable, secure, maintainable, testable code in the project's conventions with stable supported features; check official support for uncertain or new APIs and dependencies. Reuse working code; neither keep a defect because it is familiar nor rewrite just to use a newer library. Avoid deprecated patterns, unneeded dependencies, duplicate owners, speculative abstractions and hidden fallback layers. Make something a shared contract only for a real use, downstream dependency, correctness need or shared responsibility. Protect established behavior and compatibility; change architecture through its owner, not silently in code.
 
 For beginners' products, apply the basics without being asked: keep secrets out of the repository, use `.gitignore`, validate external input, and avoid designs that silently lose user data. If the product holds data the user would not want to lose, propose a backup or recovery path rather than adding one unasked.
+
+### 6.4 Writing for the project
+
+Documents, instructions and requests you write for the project are project artifacts: give them the same professional care as code, fit them to their reader and role, and make them usable in the project's own terms without depending on epodo for ordinary work. Apply this to what the selected work writes or changes; it is not a reason to rewrite other documents.
+- **For an AI reader** (standing instructions, an agent or Skill definition, a delegated or next-work request): state the goal, actual authority, protection boundaries, fixed contracts, required outcomes and evidence as relevant to the reader's task. Encourage the reader to explore better alternatives and use its full reasoning, creativity, expertise and professional judgment within those boundaries. Leave approach, tools and order to the reader unless a real dependency, protection or acceptance need fixes them. Distinguish hard boundaries, required results and evidence, autonomous methods and recommendations; verify the actual result rigorously.
+- **Product intent and technical contracts:** record the intended outcome, necessary conditions and invariants precisely; constrain implementation only as far as the contract needs (`design.md`).
+- **Evidence and records** (research, reviews, Handoffs, issues, Memory): keep facts, sources, conditions, uncertainty and scope; never compress away a condition or present inference as fact.
+- **For the user:** explain the purpose, meaningful choices and practical actions, including independent use, maintenance and recovery where relevant, in plain language.
+
+State goals and requirements directly. Avoid legalistic phrasing, unnecessary qualifiers, repeated warnings, internal labels and prescriptive procedures that add no useful meaning or constrain judgment without a real need. Use prohibitions where real boundaries require them. Keep precise legal, security, permission and technical terms, material conditions and uncertainty; never weaken an obligation by shortening it. Point to an owner instead of copying it.
 
 ## 7. Verification and acceptance
 

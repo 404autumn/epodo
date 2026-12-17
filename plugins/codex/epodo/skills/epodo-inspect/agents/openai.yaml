@@ -2,5 +2,5 @@ interface:
   display_name: "epodo Inspect"
   short_description: "Specialist inspection and audit"
 policy:
-  products: [CODEX]
+  products: [CHAT, CODEX]
   allow_implicit_invocation: false

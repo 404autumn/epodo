@@ -2,5 +2,5 @@ interface:
   display_name: "epodo"
   short_description: "AI development guidance"
 policy:
-  products: [CODEX]
+  products: [CHAT, CODEX]
   allow_implicit_invocation: false

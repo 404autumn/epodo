@@ -5,17 +5,17 @@ disable-model-invocation: true
 ---
 
 # epodo
-Use `${CLAUDE_SKILL_DIR}/references/source-bundle/` as the bundled source root, resolved by Claude Code.
+Use `${CLAUDE_SKILL_DIR}/references/source-bundle/` as the bundled source root. Where the client does not replace that placeholder, use `references/source-bundle/` relative to the actual directory containing this SKILL.md.
 
-Beta evaluation, not formal product acceptance. Source release: `0.1.0-beta.2+source.cbd0bc1e23a687c29ec5873bcd4bfbc34e4546539ed2bb152e032b09ecf90f35`. Use matching guidance fully when the user selects epodo. This does not adopt user contracts or grant effects. MIT: see LICENSE; historical notices remain under notices/donor/.
+Beta evaluation, not formal product acceptance. Source release: `0.1.0-beta.3+source.2eda6dc8df51410c5b7e6721a0853b84caac29c0782050015a39123912a3164b`. Use matching guidance fully when the user selects epodo. This does not adopt user contracts or grant effects. MIT: see LICENSE; historical notices remain under notices/donor/.
 
 Use epodo only for the current user-selected operation or its still-authorized continuation. Ordinary work follows the project’s own rules and native tools without epodo. Installation, discovery, history and a prior Handoff do not select an operation.
 
 A menu or navigation request is read-only: explain useful choices in the user’s language. Do not load the full common or specialist sources, bind a target, or execute solely to show choices. Direct requests need no menu.
 
-Use natural-language requests for planning/design, development, research/inspection, testing, redesign or transfer/restore. Inspect (three expert inspection purposes), Test (guided progress or final user testing), and Handoff are also optional explicit shortcut entries; no fixed execution sequence or required shortcut.
+Use natural-language requests for planning/design, development, research/inspection, testing, redesign or transfer/restore. Plan (product planning and technical design), Inspect (three expert inspection purposes), Test (guided progress or final user testing), and Handoff are optional explicit shortcut entries. Once epodo is selected, natural-language requests need no shortcut or fixed sequence.
 
-For selected substantive work, use the bundled `manifest.json` and the exact originals under `sources/` at the source root. Establish the matching source release, read the complete `sources/OPERATING_MODEL.md` and use its governing principle and §§2.3 and 9 to locate and read the complete applicable specialist/shared originals or the independently complete authored sections specified there, with their dependencies. Reuse valid complete readings; do not load unrelated modules. If a required original or identity is unavailable, truncated or mismatched, identify the exact gap and pause only dependent work. Do not substitute donor, private, guessed or incompatible sources.
+For selected substantive work, use the bundled `manifest.json` and the exact originals under `sources/` at the source root. Establish the matching source release, read the complete `sources/OPERATING_MODEL.md` and use its governing principle and §§2.3 and 9 to locate and read the complete applicable specialist/shared originals or the independently complete authored sections specified there, with their dependencies. Reuse valid complete readings; do not load unrelated modules. A read-tool error is not a missing original: use valid complete readings of the same release or recover the exact original through available permitted reads, including partial reads that together cover it, without bypassing actual denial. If a required original or identity remains unavailable, truncated or mismatched, identify the exact path and gap and pause only dependent work. Do not substitute summaries, donor, private, guessed or incompatible sources.
 
 Preserve mandatory protection and professional requirements; choose methods autonomously within confirmed intent, contracts and authority.
 

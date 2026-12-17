@@ -41,7 +41,7 @@ Do directly what the current tools support (OM §6.1); perform rather than draft
 
 Give one complete, usable instruction, not a fragment the user must reconstruct:
 - goal and Verified Frontier; exact project/repository; branch/ref/candidate identity or folder evidence; relevant authoritative sources and accepted evidence;
-- the specific work, authorized effects, explicit non-goals, required outputs and acceptance criteria;
+- the specific work, authorized effects, explicit non-goals, required outputs and acceptance criteria, and what the recipient decides independently (OM §6.4);
 - required OS/runtime/toolchain where it matters;
 - the evidence to return: checked target/HEAD or file identity, tool versions, commands with exit codes and results, validation scope, actual diff or file evidence, Git status where relevant, publication/readback if in scope, and remaining failures or uncertainty.
 

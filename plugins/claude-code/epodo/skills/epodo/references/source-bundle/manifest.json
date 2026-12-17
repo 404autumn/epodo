@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.0-beta.2",
+  "version": "0.1.0-beta.3",
   "entries": [
     {
       "path": "OPERATING_MODEL.md",
       "role": "common",
-      "byteLength": 30924,
-      "sha256": "239904a47da8041035602987b49698c11faff4a4c72e0ce4afec09611f002b2a"
+      "byteLength": 33362,
+      "sha256": "a7d0545d97296a9b5a297a5b492833f3323ca82038b46743879e5beee7372bd2"
     },
     {
       "path": "templates/blueprint.md",
@@ -23,8 +23,8 @@
     {
       "path": "workflows/continuity.md",
       "role": "specialist",
-      "byteLength": 20615,
-      "sha256": "34a7d489b4114273532e922fd12aa244a807376cfa03ea2827ad91c9840b38fa"
+      "byteLength": 20964,
+      "sha256": "5763ddbea2eeb52e7f0e744d57f3a67780834df64a803388692198676021b8bd"
     },
     {
       "path": "workflows/design.md",
@@ -35,14 +35,14 @@
     {
       "path": "workflows/development.md",
       "role": "specialist",
-      "byteLength": 14106,
-      "sha256": "a23dfc442acda1200b97d78df3f00f7ec377e3d22b9350f891264546305411a2"
+      "byteLength": 14163,
+      "sha256": "51852f6c8d4c7a589a90bec6ff21ff3611b949956311087858b1897d4f4a9121"
     },
     {
       "path": "workflows/environment-and-instructions.md",
       "role": "specialist",
-      "byteLength": 10197,
-      "sha256": "8f1f920b4b9c5bec2c4fc633ecc109423fddc1736111cb63cae13012b1910161"
+      "byteLength": 10577,
+      "sha256": "d3ffdbf55e1d39d14d8c13b7079e9a6026e3993455f30cb3965ffdb996fec06a"
     },
     {
       "path": "workflows/inspection-audit.md",
@@ -53,8 +53,8 @@
     {
       "path": "workflows/inspection-document.md",
       "role": "specialist",
-      "byteLength": 5584,
-      "sha256": "f4ce7143b07a6c6483c29002d753043516cc774b49cb4d4b219bb4463e45f3d7"
+      "byteLength": 6004,
+      "sha256": "2aaab46f6b5119e95a50570535657759bd8ef0bea5e9c278372ab45e69b9c7dd"
     },
     {
       "path": "workflows/inspection-pretest.md",
@@ -87,5 +87,5 @@
       "sha256": "73a4a4bc8ed3b6ab06311249f6c574cb7b2388bb7dd61c0e27be952f8d94af4c"
     }
   ],
-  "releaseId": "0.1.0-beta.2+source.cbd0bc1e23a687c29ec5873bcd4bfbc34e4546539ed2bb152e032b09ecf90f35"
+  "releaseId": "0.1.0-beta.3+source.2eda6dc8df51410c5b7e6721a0853b84caac29c0782050015a39123912a3164b"
 }

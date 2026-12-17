@@ -12,8 +12,8 @@
       "category": "productivity",
       "source": {
         "source": "archive",
-        "url": "https://github.com/404autumn/epodo/releases/download/v0.1.0-beta.2/epodo-claude-code.zip",
-        "sha256": "68a7299f8cfae3ced8be96cc0d017df1d62d313534064c93b2e81e56767b64e4"
+        "url": "https://github.com/404autumn/epodo/releases/download/v0.1.0-beta.3/epodo-claude-code.zip",
+        "sha256": "601f1d5f5487cf002def0ab1a55c74eace426183a1dc864875d47b2890051a44"
       }
     }
   ]
