@@ -8,7 +8,7 @@ epodo는 기획부터 설계, 개발, 기존 프로젝트 개선까지, AI와 �
 
 AI가 사용자의 목적과 결정을 기준으로 삼되, 그 안에서는 전문 지식과 판단력을 마음껏 쓰도록 돕습니다. 만든 제품은 epodo 없이도 계속 쓰고 고쳐 나갈 수 있도록 설계합니다.
 
-[홈페이지 및 사용 안내](https://404autumn.github.io/epodo/) · [English](https://404autumn.github.io/epodo/en.html) · [beta.3 안내](BETA.md) · [English beta guide](BETA-en.md)
+[홈페이지 및 사용 안내](https://404autumn.github.io/epodo/) · [English](https://404autumn.github.io/epodo/en.html) · [beta.4 안내](BETA.md) · [English beta guide](BETA-en.md)
 
 ## 설치
 
@@ -22,7 +22,7 @@ https://github.com/404autumn/epodo/blob/main/INSTALL-FOR-AI.md 를 읽고, 내 �
 
 | AI | 설치 | 고르는 법 |
 | --- | --- | --- |
-| ChatGPT | 플러그인 압축 파일 업로드를 지원하는 계정에서 [epodo-codex.zip](https://github.com/404autumn/epodo/releases/download/v0.1.0-beta.3/epodo-codex.zip)을 올립니다. | `@epodo` → epodo |
+| ChatGPT | 플러그인 압축 파일 업로드를 지원하는 계정에서 [epodo-codex.zip](https://github.com/404autumn/epodo/releases/download/v0.1.0-beta.4/epodo-codex.zip)을 올립니다. | `@epodo` → epodo |
 | Claude | 플러그인 → 추가 → 마켓플레이스 추가: `https://github.com/404autumn/epodo` | `+` → 플러그인 → Epodo → epodo |
 | Codex | `codex plugin marketplace add 404autumn/epodo` 후 지원하는 CLI에서 `codex plugin add epodo@epodo` 또는 플러그인 목록에서 설치 | `$epodo` |
 | Claude Code | `/plugin install epodo --marketplace https://github.com/404autumn/epodo.git` | `/epodo:epodo` |
@@ -42,7 +42,7 @@ epodo를 고르고 평소처럼 요청하면 됩니다. 따로 배울 명령어�
 
 ## 배포 및 베타
 
-[공식 릴리스 v0.1.0-beta.3](https://github.com/404autumn/epodo/releases/tag/v0.1.0-beta.3) · [검증 범위](BETA.md#5-검증-범위) · [문제 제보](https://github.com/404autumn/epodo/issues) · [문의하기 / Contact](https://404autumn.github.io/epodo/#ko/docs/beta/contact) · [보안 제보 / Security](SECURITY.md)
+[공식 릴리스 v0.1.0-beta.4](https://github.com/404autumn/epodo/releases/tag/v0.1.0-beta.4) · [검증 범위](BETA.md#5-검증-범위) · [문제 제보](https://github.com/404autumn/epodo/issues) · [문의하기 / Contact](https://404autumn.github.io/epodo/#ko/docs/beta/contact) · [보안 제보 / Security](SECURITY.md)
 
 epodo 자체는 [MIT 라이선스](LICENSE)로 무료이며 상시 서버, 별도 API 키 또는 사용자 계정을 운영하지 않습니다. 쓰는 AI의 요금제와 실제 제품 운영 비용은 별개입니다. 베타는 모든 환경에서의 정식 지원을 뜻하지 않습니다. 실제 설치 및 AI 수행의 확인 범위는 릴리스 기록과 베타 안내를 확인하세요.
 

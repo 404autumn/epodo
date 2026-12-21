@@ -2,7 +2,7 @@
 
 한국어 사용자도 같은 안내를 사용할 수 있습니다. 요청한 사람의 언어로 설명하세요.
 
-Official distribution: https://github.com/404autumn/epodo · https://404autumn.github.io/epodo/. Read the actual published release and relevant client documentation. This guide describes the beta.3 installation routes; if it is not yet present in the official published distribution, use an actually available, matching earlier release and its own instructions, or report the gap. Never install a private development candidate by inference.
+Official distribution: https://github.com/404autumn/epodo · https://404autumn.github.io/epodo/. Read the actual published release and relevant client documentation. This guide describes the beta.4 installation routes; if it is not yet present in the official published distribution, use an actually available, matching earlier release and its own instructions, or report the gap. Never install a private development candidate by inference.
 
 ## Purpose and authority
 

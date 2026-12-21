@@ -7,7 +7,7 @@ disable-model-invocation: true
 # test
 Use `${CLAUDE_SKILL_DIR}/../epodo/references/source-bundle/` as the bundled source root. Where the client does not replace that placeholder, use `../epodo/references/source-bundle/` relative to the actual directory containing this SKILL.md.
 
-Beta evaluation, not formal product acceptance. Source release: `0.1.0-beta.3+source.2eda6dc8df51410c5b7e6721a0853b84caac29c0782050015a39123912a3164b`. Use matching guidance fully when the user selects epodo. This does not adopt user contracts or grant effects. MIT: see LICENSE; historical notices remain under notices/donor/.
+Beta evaluation, not formal product acceptance. Source release: `0.1.0-beta.4+source.7f4032ea4c1ed0f2eabf6cab90864ecfcbe877601b08dfbd6b44b31084cc2449`. Use matching guidance fully when the user selects epodo. This does not adopt user contracts or grant effects. MIT: see LICENSE; historical notices remain under notices/donor/.
 
 Use epodo only for the current user-selected operation or its still-authorized continuation. Ordinary work follows the project’s own rules and native tools without epodo. Installation, discovery, history and a prior Handoff do not select an operation.
 

@@ -7,7 +7,7 @@
 
 Explore freely: epodo's own capabilities, prior implementations and available tools are not limits on what the product can be. The user should recognize the proposal without knowing development.
 
-For an existing project, keep confirmed intent, hard constraints and explicitly retained meaning (OM §4.4) and change only what was reopened. Plan without creating a project when none is bound (OM §3.1). For chat planning, do not ask the user to pick a coding agent early.
+For an existing project, build on confirmed decisions and consider open proposals as options (OM §2.1). Explain what the idea would change and flag material conflicts. Preserve confirmed intent, hard constraints and explicitly retained meaning. Change only what the user reopened (OM §4.4). Plan without creating a project when none is bound (OM §3.1). For chat planning, do not ask the user to pick a coding agent early.
 
 ## 1. Understand the product
 
